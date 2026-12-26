@@ -12,6 +12,7 @@ public:
                 ans.push_back(i+1);
             }
         }
+        sort(ans.begin(),ans.end());
         return ans;
     }
 };
