@@ -7,6 +7,7 @@ public:
         }
         for(int i=0;i<nums.size();i++){
             if(vis[i]) continue;
+            if(i>0 && nums[i]==nums[i-1] && !vis[i-1]) continue;
             temp.push_back(nums[i]);
             vis[i]=true;
             solve(nums,temp,vis,ans);
